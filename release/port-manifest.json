@@ -3,13 +3,13 @@
   "upstream": {
     "repository": "cline/cline",
     "remote": "upstream",
-    "tag": "cli-v3.0.75",
-    "commit": "06f0ec711ea417430d552b98e7911fdac6f495a1",
-    "cliVersion": "3.0.75"
+    "tag": "cli-v3.0.76",
+    "commit": "2a0f0485807a95c181bf8077da5689101f8b3cb1",
+    "cliVersion": "3.0.76"
   },
   "termux": {
-    "releaseTag": "v3.0.75-termux.2",
-    "revision": 2,
+    "releaseTag": "v3.0.76-termux.1",
+    "revision": 1,
     "platform": "android",
     "architecture": "aarch64",
     "candidateHost": "s25u-lan"
